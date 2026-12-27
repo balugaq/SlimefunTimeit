@@ -3,7 +3,7 @@ authors:
   - balugaq
 main: com.balugaq.sftimeit.core.SlimefunTimeit
 website: https://github.com/balugaq/SlimefunTimeit
-version: ${project.version}
+version: ${version}
 api-version: 1.17
 depend:
   - Slimefun
