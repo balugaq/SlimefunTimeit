@@ -4,7 +4,7 @@
 [versions]
 paper-api = "1.21.4-R0.1-SNAPSHOT"
 slimefun4 = "2025.1"
-jetbrains-annotations = "24.1.0"
+jetbrains-annotations = "26.1.0"
 jspecify = "1.0.1"
 lombok = "1.18.48"
 shadow = "9.6.1"
